@@ -25,7 +25,6 @@ export type JLPTResults = {
 };
 
 export const databaseEmptyJLPTResults = (): JLPTResults => {
-  const known = databaseGetWords();
   const getCount = (level: string) => ({
     known: 0,
     total: Object.keys(tangoJlpt).filter(
