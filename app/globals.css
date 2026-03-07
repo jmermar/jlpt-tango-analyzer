@@ -1,19 +1,27 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Black Ops One";
+  src: url("./fonts/BlackOpsOne-Regular.ttf");
+}
+
 :root {
   color: #ffecd1;
 }
 
 @theme {
-  --color-background: #264653;
-  --color-title: #2a9d8f;
-  --color-fg: #ffecd1;
-  --color-bar-bg: #081c15;
-  --color-bar-fg: #74c69d;
-  --color-button-bg: #e76f51;
-  --color-button-fg: #ffecd1;
+  --color-background: #005f73;
+  --color-title: #52b69a;
+  --color-fg: #e9d8a6;
+  --color-bar-bg: #001219;
+  --color-bar-fg: #52b69a;
+  --color-button-bg: #ee9b00;
+  --color-button-bg-hover: #bb3e03;
+  --color-button-fg: #e9d8a6;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --font-title: "Black Ops One";
 }
 
 body {

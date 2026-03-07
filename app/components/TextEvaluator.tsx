@@ -14,7 +14,8 @@ export const TextEvaluator: React.FC<EvaluatorProps> = ({
 }) => {
   const [inputValue, setInputValue] = useState<string>("");
 
-  const buttonStyle = "bg-button-bg rounded-md px-4 py-1 text-fg";
+  const buttonStyle =
+    "bg-button-bg hover:bg-button-bg-hover rounded-md px-4 py-1 text-fg transition duration-500";
 
   return (
     <div className="w-full flex flex-col gap-3 p-4 bg-white rounded-lg shadow-md">

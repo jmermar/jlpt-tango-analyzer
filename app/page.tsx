@@ -28,15 +28,15 @@ export default function Home() {
     setLoaded(true);
   }, [setWordsKnown]);
   return (
-    <div className="flex  flex-col min-h-screen items-center justify-center bg-background font-sans dark:bg-black">
+    <div className="flex  flex-col min-h-screen items-center justify-center p-4 bg-background font-sans dark:bg-black">
       <main className="flex min-h-screen w-full max-w-3xl flex-col items-center gap-4 py-12">
         <header className="">
           <div className="container mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-mono font-bold text-title mb-2 tracking-tight">
-              Tango Level Evaluator
+            <h1 className="text-6xl font-title text-title mb-2 tracking-tight">
+              Japanese vocabulary evaluator.
             </h1>
-            <p className="text-lg md:text-xl font-mono text-title font-bold max-w-2xl mx-auto">
-              Check how advanced your japanese is
+            <p className="text-lg font-mono text-fg font-bold max-w-2xl mx-auto">
+              Check how much of the JLPT you know based on your vocabulary.
             </p>
           </div>
         </header>

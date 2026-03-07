@@ -32,7 +32,6 @@ export const WordProgressStat = ({
         />
       </div>
       <p className=" text-fg font-mono text-lg">
-        {" "}
         <strong>{progress.known}</strong> of {progress.total} words known.
       </p>
     </div>

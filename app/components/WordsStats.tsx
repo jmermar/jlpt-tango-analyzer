@@ -14,7 +14,9 @@ export const WordStats = (props: WordStatsProps) => {
   return (
     <div className="flex flex-col w-full gap-3">
       <h1 className="text-3xl font-mono font-bold text-title"> Progress </h1>
-      <div className="text-fg font-mono"> {knownWords} words known.</div>
+      <div className="text-fg font-mono">
+        <strong>{knownWords}</strong> words known.
+      </div>
       <div className="flex flex-col gap-3">
         <h1 className="text-2xl font-mono font-bold text-title"> JLPT stats</h1>
         <WordProgressStat progress={results.N5} level="N5" />
