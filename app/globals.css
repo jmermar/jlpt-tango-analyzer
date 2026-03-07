@@ -4,19 +4,16 @@
   color: #ffecd1;
 }
 
-@theme inline {
+@theme {
   --color-background: #264653;
   --color-title: #2a9d8f;
   --color-fg: #ffecd1;
+  --color-bar-bg: #081c15;
+  --color-bar-fg: #74c69d;
   --color-button-bg: #e76f51;
   --color-button-fg: #ffecd1;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-  }
 }
 
 body {
