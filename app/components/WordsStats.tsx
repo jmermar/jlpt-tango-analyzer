@@ -1,5 +1,4 @@
-import React from "react";
-import { databaseGetJLPTResults, JLPTResults } from "../logic/Database";
+import { JLPTResults } from "../logic/Database";
 import { WordProgressStat } from "./WordProgressStat";
 
 interface WordStatsProps {
